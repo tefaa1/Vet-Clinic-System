@@ -1,0 +1,19 @@
+1- the business classes and methods is
+	1- the class is : BaseGatewayIntegrationService, the method is : executePost
+	2- the class is : BaseTransactionGatewayIntegrationService, the method is : find
+	3- the class is : SalesOrderManagerImpl, the method is : isTransactionCreatedOnERP
+	4- the class is : AbstractERPPublishedEntityManager, the method is : 
+		doActualPublishingInErp and publishInErp and publish
+	5- the class is : SalesOrderInvoicingHandlerImpl, the method is : doBeforeInvoicing
+	6- the class is : SalesOrderManagerImpl, the method is : 
+		invoice and create 
+	7- the class is : AbstractSyncEntityServiceImpl, the method is : doCreate
+	8- the class is : AbstractSyncEntityService, the method is : create
+	9- the class is : AbstractSyncServiceDispatcher, the method is : dispatch
+
+2- at com.server.gateway.client.base.BaseGatewayIntegrationService.executePost(BaseGatewayIntegrationService.java:60)
+
+	this is the line where we should add a breakpoint as the exception is caused by a failed
+	post connection to the url http://localhost:9090/integration-gateway/salesOrder/find 
+	the executePost method in the BaseGatewayIntegrationService class is most likely 
+	where the exception begin
